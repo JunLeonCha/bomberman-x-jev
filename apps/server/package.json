@@ -1,0 +1,13 @@
+{
+  "name": "@bomberman/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "tsx watch --env-file-if-exists=../../.env src/main.ts", "build": "tsup --config tsup.config.ts" },
+  "dependencies": {
+    "@bomberman/game-core": "*",
+    "@bomberman/protocol": "*",
+    "@bomberman/bot-agents": "*",
+    "socket.io": "^4.8.1"
+  }
+}

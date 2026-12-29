@@ -1,0 +1,8 @@
+{
+  "name": "@bomberman/protocol",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts", "./appearance": "./src/appearance.ts", "./maps": "./src/maps.ts" },
+  "dependencies": { "@bomberman/game-core": "*", "zod": "^4.1.12" }
+}
